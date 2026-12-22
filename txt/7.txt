@@ -1,0 +1,19 @@
+缺失值统计:
+Pclass        0
+Age           0
+SibSp         0
+Parch         0
+Fare          0
+Sex_0         0
+Sex_female    0
+Sex_male      0
+Embarked_0    0
+Embarked_C    0
+Embarked_Q    0
+Embarked_S    0
+dtype: int64
+训练集大小: 572
+测试集大小: 143
+特征数量: 12
+模型准确率: 0.7692
+@prediction_accuracy[0.77]

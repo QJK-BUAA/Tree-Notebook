@@ -1,0 +1,3 @@
+@price_range_mean[16.65]: The mean should be a single real number rounded to two decimal places.
+@price_range_median[15.67]: The median should be a single real number rounded to two decimal places.
+@price_range_std_dev[6.72]: The standard deviation should be a single real number rounded to two decimal places.
